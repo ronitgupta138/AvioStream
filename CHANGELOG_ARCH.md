@@ -4,3 +4,4 @@
 - [4] test: add end-to-end integration test for LightGBM pipelines
 - [5] feat: add Prometheus metrics exporter endpoint
 - [6] refactor: decouple anomaly detection from Netty network transport
+- [7] docs: add architecture sequence diagram for telemetry streaming
