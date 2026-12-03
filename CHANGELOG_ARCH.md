@@ -1,2 +1,3 @@
 - [1] perf: tune Java 21 virtual thread executor pool parameters
 - [2] feat: implement zero-copy byte buffer parser for C-MAPSS streams
+- [3] ml: optimize ONNX runtime inference session pooling
