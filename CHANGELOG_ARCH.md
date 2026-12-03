@@ -2,3 +2,4 @@
 - [2] feat: implement zero-copy byte buffer parser for C-MAPSS streams
 - [3] ml: optimize ONNX runtime inference session pooling
 - [4] test: add end-to-end integration test for LightGBM pipelines
+- [5] feat: add Prometheus metrics exporter endpoint
