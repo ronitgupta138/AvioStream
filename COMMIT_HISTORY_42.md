@@ -1,3 +1,4 @@
 - feat(telemetry): C-MAPSS ingestion pipeline
 - feat(ml): Isolation Forest & LightGBM scoring
 - feat(onnx): <0.014ms runtime optimization
+- feat(stream): virtual threads >48k msgs/s
