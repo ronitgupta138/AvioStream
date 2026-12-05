@@ -3,3 +3,4 @@
 - feat(onnx): <0.014ms runtime optimization
 - feat(stream): virtual threads >48k msgs/s
 - feat(ui): Streamlit digital twin dashboard
+- ci(github): automated CI/CD pipeline
