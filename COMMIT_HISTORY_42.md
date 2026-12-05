@@ -1,1 +1,2 @@
 - feat(telemetry): C-MAPSS ingestion pipeline
+- feat(ml): Isolation Forest & LightGBM scoring
