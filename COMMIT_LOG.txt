@@ -3,3 +3,4 @@
 - ml(loss): implement custom asymmetric NASA PHM loss penalty function
 - test(telemetry): add Monte Carlo sensor noise simulation harness
 - feat(regime): add K-Means operating regime normalizer (K=6) for FD004
+- docs(specs): document Remaining Useful Life (RUL) regression pipeline
