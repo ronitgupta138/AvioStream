@@ -6,3 +6,4 @@
 - docs(specs): document Remaining Useful Life (RUL) regression pipeline
 - refactor(pruning): automate invariant sensor pruning for 21 telemetry channels
 - test(benchmark): verify sub-15ms deterministic SAP PM work-order dispatch
+- feat(drift): implement Population Stability Index (PSI) drift governance loop
