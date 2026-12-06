@@ -10,3 +10,4 @@
 - chore(gradle): configure native build optimizations for Java 21 virtual threads
 - fix(buffer): prevent memory fragmentation in circular telemetry ring buffer
 - docs(benchmarks): publish NASA C-MAPSS FD001-FD004 RMSE comparison tables
+- feat(cmms): add automated BAPI payload generation for IBM Maximo / SAP
