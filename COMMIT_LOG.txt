@@ -1,3 +1,4 @@
 - feat(loom): optimize virtual thread ring buffer for >48k msgs/s ingestion
 - perf(onnx): integrate ONNX runtime JNI bindings for 0.014ms edge inference
 - ml(loss): implement custom asymmetric NASA PHM loss penalty function
+- test(telemetry): add Monte Carlo sensor noise simulation harness
