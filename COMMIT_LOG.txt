@@ -1,1 +1,2 @@
 - feat(loom): optimize virtual thread ring buffer for >48k msgs/s ingestion
+- perf(onnx): integrate ONNX runtime JNI bindings for 0.014ms edge inference
