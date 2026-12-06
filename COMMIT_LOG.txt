@@ -11,3 +11,4 @@
 - fix(buffer): prevent memory fragmentation in circular telemetry ring buffer
 - docs(benchmarks): publish NASA C-MAPSS FD001-FD004 RMSE comparison tables
 - feat(cmms): add automated BAPI payload generation for IBM Maximo / SAP
+- test(integration): add multi-unit failure degradation trajectory test suite
