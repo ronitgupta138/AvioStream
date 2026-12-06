@@ -1,0 +1,1 @@
+- feat(loom): optimize virtual thread ring buffer for >48k msgs/s ingestion
