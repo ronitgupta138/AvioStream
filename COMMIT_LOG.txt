@@ -8,3 +8,4 @@
 - test(benchmark): verify sub-15ms deterministic SAP PM work-order dispatch
 - feat(drift): implement Population Stability Index (PSI) drift governance loop
 - chore(gradle): configure native build optimizations for Java 21 virtual threads
+- fix(buffer): prevent memory fragmentation in circular telemetry ring buffer
